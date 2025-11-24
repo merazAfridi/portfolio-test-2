@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+<g clip-path="url(#clip0_135_7)">
+<path d="M64 0C28.656 0 0 28.656 0 64C0 99.344 28.656 128 64 128C99.344 128 128 99.344 128 64C128 28.656 99.344 0 64 0Z" fill="#303030"/>
+<path d="M89.376 43.152L79.168 37.888L48.608 55.456V37.76H38.208V90.24H48.608V72.224L79.168 89.92L89.376 84.544V43.152ZM48.608 65.888V59.84L55.584 63.776L48.608 67.84V65.888Z" fill="#8CC84B"/>
+</g>
+<defs>
+<clipPath id="clip0_135_7">
+<rect width="128" height="128" fill="white"/>
+</clipPath>
+</defs>
+</svg>
